@@ -1,0 +1,50 @@
+Test.private_03: in02: $r0: {new01}
+Test.private_03: in03: $r0: {new01}
+Test.private_03: in04: $r0: {new01}
+Test.private_03: in04: r3: {new01}
+Test.private_03: in05: $r0: {new01}
+Test.private_03: in05: $r2: {new06}
+Test.private_03: in05: r3: {new01, new06}
+Test.private_03: in05: new01.next: {new06}
+Test.private_03: in05: new06.next: {new06}
+Test.private_03: in06: $r0: {new01}
+Test.private_03: in06: $r2: {new06}
+Test.private_03: in06: r3: {new01, new06}
+Test.private_03: in06: new01.next: {new06}
+Test.private_03: in06: new06.next: {new06}
+Test.private_03: in07: $r0: {new01}
+Test.private_03: in07: $r2: {new06}
+Test.private_03: in07: r3: {new01, new06}
+Test.private_03: in07: new01.next: {new06}
+Test.private_03: in07: new06.next: {new06}
+Test.private_03: in08: $r0: {new01}
+Test.private_03: in08: $r2: {new06}
+Test.private_03: in08: r3: {new01, new06}
+Test.private_03: in08: new01.next: {new06}
+Test.private_03: in08: new06.next: {new06}
+Test.private_03: in09: $r0: {new01}
+Test.private_03: in09: $r2: {new06}
+Test.private_03: in09: r3: {new01, new06}
+Test.private_03: in09: new01.next: {new06}
+Test.private_03: in09: new06.next: {new06}
+Test.private_03: in10: $r0: {new01}
+Test.private_03: in10: $r2: {new06}
+Test.private_03: in10: r3: {new06}
+Test.private_03: in10: new01.next: {new06}
+Test.private_03: in10: new06.next: {new06}
+Test.private_03: in11: $r0: {new01}
+Test.private_03: in11: $r2: {new06}
+Test.private_03: in11: r3: {new06}
+Test.private_03: in11: new01.next: {new06}
+Test.private_03: in11: new06.next: {new06}
+Test.private_03: in12: $r0: {new01}
+Test.private_03: in12: $r2: {new06}
+Test.private_03: in12: r3: {new01, new06}
+Test.private_03: in12: new01.next: {new06}
+Test.private_03: in12: new06.next: {new06}
+Test.private_03: in13: $r0: {new01}
+Test.private_03: in13: r1: {new06}
+Test.private_03: in13: $r2: {new06}
+Test.private_03: in13: r3: {new01, new06}
+Test.private_03: in13: new01.next: {new06}
+Test.private_03: in13: new06.next: {new06}

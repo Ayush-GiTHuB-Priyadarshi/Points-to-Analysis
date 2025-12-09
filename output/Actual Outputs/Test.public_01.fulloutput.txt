@@ -1,0 +1,21 @@
+Processing Unit: 0
+
+Processing Unit: 1
+Test.public_01: in01: $r0: {new00}
+
+Processing Unit: 2
+Test.public_01: in02: $r0: {new00}
+
+Processing Unit: 3
+Test.public_01: in03: $r0: {new00}
+Test.public_01: in03: $r1: {new02}
+
+Processing Unit: 4
+Test.public_01: in04: $r0: {new00}
+Test.public_01: in04: $r1: {new02}
+
+Processing Unit: 5
+Test.public_01: in05: $r0: {new00}
+Test.public_01: in05: $r1: {new02}
+Test.public_01: in05: new02.f: {new00}
+
