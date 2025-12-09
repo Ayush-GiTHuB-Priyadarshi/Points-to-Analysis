@@ -1,4 +1,4 @@
-# **PAV 2025 – Intra-Procedural Points-to Analysis Tool**
+# **Intra-Procedural Points-to Analysis Tool**
 
 This repository implements an **intra-procedural, flow-sensitive, may-points-to analysis** for Java programs using the **Soot** static analysis framework.
 
